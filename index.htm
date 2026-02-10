@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="src/output.css">
+    <link rel="stylesheet" href="src/input.css">
+    <link rel="stylesheet" href="stylee.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="h-auto">
+        <!-- Mobil menu start -->
+        <div class="mobil-menu md:hidden">
+            <div class="flex items-center justify-between px-4 py-6">
+                <div>
+                   <h1 class="text-3xl font-bold text-[#81c408]">FruitTables</h1> 
+                </div>
+                <div class="menu-icon flex items-center justify-center border border-[#0000008c] 1px solid w-13 h-9 rounded-2xl ">
+                    <i onclick="menuopen()" class="fa-solid fa-bars text-xl text-[#81c408]"></i>
+                </div>
+            </div>
+        </div>
+        <div id="menubar"  class=" md:hidden transition-all duration-300 -top-full shadow-lg mobilmenu-list bg-white fixed h-auto w-full ">
+            <span onclick="menuopen()" class="flex items-center justify-end m-5 text-2xl text-[#81c408]">X</span>
+            <ul class="px-5 pb-4 flex flex-col justify-center gap-4">
+                <li><a href="" class="text-md font-bold text-[#81c408]">Home</a></li>
+                <li><a href="">Shop</a></li>
+                <li><a href="">Shop Detail</a></li>
+                <li><a href="">Pages</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+            <div class="flex items-center px-5 mb-5 gap-3">
+                <div class="w-9 h-9 border border-[#ffb524] rounded-[50%] flex justify-center items-center">
+                    <i class="fa-solid fa-magnifying-glass text-[#81c408] text-[16px]"></i>
+                </div>
+                <i class="fa-solid fa-bag-shopping text-[#81c408] text-3xl"></i>
+                <i class="fa-solid fa-user text-[#81c408] text-3xl"></i>
+            </div>
+        </div>
+        <!-- Mobil menu end -->
+
+        <div class="desktop-menu hidden md:flex justify-center " id="fixdesktop" >
+            <div class="w-[1200px] items-center flex justify-around pt-6">
+                <div>
+                    <h1 class="text-4xl font-bold text-[#81c408]">FruitTables</h1>
+                </div>
+                <div>
+                    <ul class="flex gap-5">
+                        <li><a href="" class="text-md font-bold text-[#81c408]">Home</a></li>
+                        <li><a href="">Shop</a></li>
+                        <li><a href="">Shop Detail</a></li>
+                        <li><a href="">Pages</a></li>
+                        <li><a href="">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="flex gap-3">
+                    <div class="w-9 h-9 border border-[#ffb524] rounded-[50%] flex justify-center items-center">
+                    <i class="fa-solid fa-magnifying-glass text-[#81c408] text-[16px]"></i>
+                    </div>
+                    <i class="fa-solid fa-bag-shopping text-[#81c408] text-3xl"></i>
+                    <i class="fa-solid fa-user text-[#81c408] text-3xl"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main >
+        <div id="bg-photo">
+            <div  class="mx-5 mt-12 md:py-13 md:w-[1200px] md:mx-auto md:flex md:justify-between md:items-center ">
+            <div>
+                <h4 class="text-2xl md:text-4xl  text-orange-400 font-bold">100% Organic Foods</h4>
+                <h1 class="text-6xl font-bold text-[#81c408] mt-5">Organic Veggies & Fruits Foods</h1>
+                <div class="flex items-center mt-9 border-2 border-amber-500 rounded-full  justify-between md:max-w-[70%]">
+                    <div class="px-6 py-4 w-[50px]">
+                        <input type="text" placeholder="Search" class="outline-none border-none focus:ring-0">
+                    </div>
+                    <div class="bg-[#81c408] rounded-full text-md px-6 py-4 text-white border-amber-500 border-2">
+                        <button>Submit Now</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Slider -->
+             <div class="w-[100%] md:w-[60%] mt-[12px]">
+            <div id="default-carousel" class="relative w-full" data-carousel="slide">
+              <div class="relative h-96 overflow-hidden rounded-base">
+                <div class="duration-700 ease-in-out absolute inset-0 transition-transform transform z-10 translate-x-full z-20" data-carousel-item="">
+                  <img src="img/s1.png" class="relative bg-[#ffb524] rounded-2xl absolute block w-full object-cover -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                  <p class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-[#ffb524]/70 py-2 px-7 rounded-2xl text-[25px] text-white">
+                    Fruites
+                  </p>
+                </div>
+                <div class="duration-700 ease-in-out absolute inset-0 transition-transform transform z-20 translate-x-0 z-30" data-carousel-item="">
+                  <img src="img/s2.jpg" class="relative rounded-2xl absolute block w-full object-cover -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                  <p class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-[#ffb524]/70 py-2 px-7 rounded-2xl text-[25px] text-white">
+                    Vesitables
+                  </p>
+                </div>
+              </div>
+              <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev="">
+                <span class="rounded-[50%] inline-flex items-center justify-center w-10 h-10 rounded-base bg-[#81c408]">
+                  <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"></path>
+                  </svg>
+                  <span class="sr-only">Previous</span>
+                </span>
+              </button>
+              <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next="">
+                <span class="rounded-[50%] inline-flex items-center justify-center w-10 h-10 rounded-base bg-[#81c408]">
+                  <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"></path>
+                  </svg>
+                  <span class="sr-only">Next</span>
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+        </div>
+        <div  id="cards" class=""></div>
+        <div class="products px-5 mt-20 md:flex md:justify-between md:w-[1200px] md:m-auto md:items-center ">
+            <div>
+                <h1 class="text-3xl font-bold">Our organic Products</h1>
+            </div>
+            <div  id="category" class="catagory  grid grid-cols-2 gap-6 m-7 lg:flex items-center list-none"></div>
+        </div>
+        <div id="productcards" class="md:grid md:grid-cols-4 md:w-[1200px] md:m-auto"></div>
+        <div>
+            <div class="md:flex md:w-[1300px] md:m-auto md:mt-14" >
+                <h1 class="text-[#45595b] font-[600] text-[25px] w-[70%] lg:w-[90%] mx-auto lg:text-[40px]">Free Organic Vegatables</h1>
+            </div>
+            <!-- <div class="flex gap-4 absolute top-5 right-5">
+                <span class="text-[#81c408] border border-[#ffb524]  rounded-2xl w-[40px] text-center hover:bg-[#ffb524] hover:text-white duration-300">←</span>
+                <span class=" text-[#81c408] border border-[#ffb524] rounded-2xl w-[40px] text-center hover:bg-[#ffb524] hover:text-white duration-300">→</span>
+            </div> -->
+            <div id="vgcards" class="mb-6 md:flex md:w-[1300px] md:m-auto md:gap-5 md:mt-20 "></div>
+        </div>
+
+        <!-- Exotic fruits -->
+         <div id="exotic" class="p-4 md:mt-40">
+            <div class="md:flex md:justify-center md:items-center md:w-[1200px] md:m-auto md:my-11">
+                <div class="mt-6">
+                    <h1 class="text-white text-4xl font-bold md:text-7xl">Fresh Exotic Fruits</h1>
+                    <p class="text-3xl text-[#45595b] mt-3 md:text-7xl">in Our Store</p>
+                    <p class="mt-3 text-[#576355]">The generated Lorem Ipsum is therefore always free from repetition injected humour, or non-characteristic words etc.</p>
+                    <button class="mt-5 text-[#576355] border-2 border-white p-5 w-[130px] rounded-full">BUY</button>
+                </div>
+                <div class="my-5">
+                    <img src="img/baner-1.png" alt="">
+                </div>
+            </div>
+         </div>
+        <!--  Bestfruit   -->
+          <div class="container py-[48px] px-[12px] text-center md:w-[1200px] md:m-auto">
+          <div class="px-[12px]">
+            <h1 class="text-[35px] lg:text-[56px] text-[#45595b] mb-[8px] font-bold">
+              Bestseller Products
+            </h1>
+            <p class="mb-[16px] text-[#747d88] font-medium">
+              Latin words, combined with a handful of model sentence structures,
+              to generate Lorem Ipsum which looks reasonable.
+            </p>
+
+            <div id="best" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"><div class="flex items-center justify-between p-[24px] bg-[#f4f6f8] rounded-2xl">
+                <div class="px-[12px]">
+                  <img src="https://themewagon.github.io/fruitables/img/best-product-1.jpg" alt="" class="rounded-[50%] w-[145px]">
+                </div>
+                <div class="px-[12px] text-left">
+                  <p class="text-[20px] text-[#45595b] font-medium">
+                    Organic Tomato
+                  </p>
+                  <div>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#747d88]"></i>
+                  </div>
+                  <p class="mb-[16px] text-[#45595b] text-[22px] font-bold">
+                    3.12 $
+                  </p>
+                  <a href="" class="whitespace-nowrap hover:bg-[#ffb524] hover:text-white duration-300 border border-[#ffb524] font-medium rounded-4xl px-[10px] py-[6px] text-primary text-[#81c408]"><i class="fa-solid fa-bag-shopping mr-2 text-[#81c408]"></i>Add to cart</a>
+                </div>
+              </div><div class="flex items-center justify-between p-[24px] bg-[#f4f6f8] rounded-2xl">
+                <div class="px-[12px]">
+                  <img src="https://themewagon.github.io/fruitables/img/best-product-2.jpg" alt="" class="rounded-[50%] w-[145px]">
+                </div>
+                <div class="px-[12px] text-left">
+                  <p class="text-[20px] text-[#45595b] font-medium">
+                    Organic Tomato
+                  </p>
+                  <div>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#747d88]"></i>
+                  </div>
+                  <p class="mb-[16px] text-[#45595b] text-[22px] font-bold">
+                    3.12 $
+                  </p>
+                  <a href="" class="whitespace-nowrap hover:bg-[#ffb524] hover:text-white duration-300 border border-[#ffb524] font-medium rounded-4xl px-[10px] py-[6px] text-primary text-[#81c408]"><i class="fa-solid fa-bag-shopping mr-2 text-[#81c408]"></i>Add to cart</a>
+                </div>
+              </div><div class="flex items-center justify-between p-[24px] bg-[#f4f6f8] rounded-2xl">
+                <div class="px-[12px]">
+                  <img src="https://themewagon.github.io/fruitables/img/best-product-3.jpg" alt="" class="rounded-[50%] w-[145px]">
+                </div>
+                <div class="px-[12px] text-left">
+                  <p class="text-[20px] text-[#45595b] font-medium">
+                    Organic Tomato
+                  </p>
+                  <div>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#747d88]"></i>
+                  </div>
+                  <p class="mb-[16px] text-[#45595b] text-[22px] font-bold">
+                    3.12 $
+                  </p>
+                  <a href="" class="whitespace-nowrap hover:bg-[#ffb524] hover:text-white duration-300 border border-[#ffb524] font-medium rounded-4xl px-[10px] py-[6px] text-primary text-[#81c408]"><i class="fa-solid fa-bag-shopping mr-2 text-[#81c408]"></i>Add to cart</a>
+                </div>
+              </div><div class="flex items-center justify-between p-[24px] bg-[#f4f6f8] rounded-2xl">
+                <div class="px-[12px]">
+                  <img src="https://themewagon.github.io/fruitables/img/best-product-4.jpg" alt="" class="rounded-[50%] w-[145px]">
+                </div>
+                <div class="px-[12px] text-left">
+                  <p class="text-[20px] text-[#45595b] font-medium">
+                    Organic Tomato
+                  </p>
+                  <div>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#747d88]"></i>
+                  </div>
+                  <p class="mb-[16px] text-[#45595b] text-[22px] font-bold">
+                    3.12 $
+                  </p>
+                  <a href="" class="whitespace-nowrap hover:bg-[#ffb524] hover:text-white duration-300 border border-[#ffb524] font-medium rounded-4xl px-[10px] py-[6px] text-primary text-[#81c408]"><i class="fa-solid fa-bag-shopping mr-2 text-[#81c408]"></i>Add to cart</a>
+                </div>
+              </div><div class="flex items-center justify-between p-[24px] bg-[#f4f6f8] rounded-2xl">
+                <div class="px-[12px]">
+                  <img src="https://themewagon.github.io/fruitables/img/best-product-5.jpg" alt="" class="rounded-[50%] w-[145px]">
+                </div>
+                <div class="px-[12px] text-left">
+                  <p class="text-[20px] text-[#45595b] font-medium">
+                    Organic Tomato
+                  </p>
+                  <div>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#747d88]"></i>
+                  </div>
+                  <p class="mb-[16px] text-[#45595b] text-[22px] font-bold">
+                    3.12 $
+                  </p>
+                  <a href="" class="whitespace-nowrap hover:bg-[#ffb524] hover:text-white duration-300 border border-[#ffb524] font-medium rounded-4xl px-[10px] py-[6px] text-primary text-[#81c408]"><i class="fa-solid fa-bag-shopping mr-2 text-[#81c408]"></i>Add to cart</a>
+                </div>
+              </div><div class="flex items-center justify-between p-[24px] bg-[#f4f6f8] rounded-2xl">
+                <div class="px-[12px]">
+                  <img src="https://themewagon.github.io/fruitables/img/best-product-6.jpg" alt="" class="rounded-[50%] w-[145px]">
+                </div>
+                <div class="px-[12px] text-left">
+                  <p class="text-[20px] text-[#45595b] font-medium">
+                    Organic Tomato
+                  </p>
+                  <div>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#81c408]"></i>
+                    <i class="fa-solid fa-star text-[#747d88]"></i>
+                  </div>
+                  <p class="mb-[16px] text-[#45595b] text-[22px] font-bold">
+                    3.12 $
+                  </p>
+                  <a href="" class="whitespace-nowrap hover:bg-[#ffb524] hover:text-white duration-300 border border-[#ffb524] font-medium rounded-4xl px-[10px] py-[6px] text-primary text-[#81c408]"><i class="fa-solid fa-bag-shopping mr-2 text-[#81c408]"></i>Add to cart</a>
+                </div>
+              </div></div>
+
+            <div id="organic" class="grid sm:grid-cols-2 lg:grid-cols-4 py-[48px]"><div class="my-[24px] mx-[12px]">
+              <img src="https://themewagon.github.io/fruitables/img/fruite-item-1.jpg" alt="" class="rounded-2xl">
+              <div class="py-[24px]">
+                <p class="text-[20px] text-[#45595b] font-medium">Organic Tomato</p>
+                <div>
+                  <i class="fa-solid fa-star text-[#81c408]"></i>
+                  <i class="fa-solid fa-star text-[#81c408]"></i>
+                  <i class="fa-solid fa-star text-[#81c408]"></i>
+                  <i class="fa-solid fa-star text-[#81c408]"></i>
+                  <i class="fa-solid fa-star text-[#747d88]"></i>
+                </div>
+                <p class="mb-[16px] text-[#45595b] text-[22px] font-bold">
+                 3.12
+                </p>
+                <a href="" class="whitespace-nowrap hover:bg-[#ffb524] hover:text-white duration-300 border border-[#ffb524] font-medium rounded-4xl px-[10px] py-[6px] text-primary text-[#81c408]"><i class="fa-solid fa-bag-shopping mr-2 text-[#81c408]"></i>Add to cart</a>
+              </div>
+            </div><div class="my-[24px] mx-[12px]">
+              <img src="https://themewagon.github.io/fruitables/img/fruite-item-2.jpg" alt="" class="rounded-2xl">
+              <div class="py-[24px]">
+                <p class="text-[20px] text-[#45595b] font-medium">Organic Tomato</p>
+                <div>
+                  <i class="fa-solid fa-star text-[#81c408]"></i>
+                  <i class="fa-solid fa-star text-[#81c408]"></i>
+                  <i class="fa-solid fa-star text-[#81c408]"></i>
+                  <i class="fa-solid fa-star text-[#81c408]"></i>
+                  <i class="fa-solid fa-star text-[#747d88]"></i>
+                </div>
+                <p class="mb-[16px] text-[#45595b] text-[22px] font-bold">
+                 3.12
+                </p>
+                <a href="" class="whitespace-nowrap hover:bg-[#ffb524] hover:text-white duration-300 border border-[#ffb524] font-medium rounded-4xl px-[10px] py-[6px] text-primary text-[#81c408]"><i class="fa-solid fa-bag-shopping mr-2 text-[#81c408]"></i>Add to cart</a>
+              </div>
+            </div><div class="my-[24px] mx-[12px]">
+              <img src="https://themewagon.github.io/fruitables/img/fruite-item-3.jpg" alt="" class="rounded-2xl">
+              <div class="py-[24px]">
+                <p class="text-[20px] text-[#45595b] font-medium">Organic Tomato</p>
+                <div>
+                  <i class="fa-solid fa-star text-[#81c408]"></i>
+                  <i class="fa-solid fa-star text-[#81c408]"></i>
+                  <i class="fa-solid fa-star text-[#81c408]"></i>
+                  <i class="fa-solid fa-star text-[#81c408]"></i>
+                  <i class="fa-solid fa-star text-[#747d88]"></i>
+                </div>
+                <p class="mb-[16px] text-[#45595b] text-[22px] font-bold">
+                 3.12
+                </p>
+                <a href="" class="whitespace-nowrap hover:bg-[#ffb524] hover:text-white duration-300 border border-[#ffb524] font-medium rounded-4xl px-[10px] py-[6px] text-primary text-[#81c408]"><i class="fa-solid fa-bag-shopping mr-2 text-[#81c408]"></i>Add to cart</a>
+              </div>
+            </div><div class="my-[24px] mx-[12px]">
+              <img src="https://themewagon.github.io/fruitables/img/fruite-item-4.jpg" alt="" class="rounded-2xl">
+              <div class="py-[24px]">
+                <p class="text-[20px] text-[#45595b] font-medium">Organic Tomato</p>
+                <div>
+                  <i class="fa-solid fa-star text-[#81c408]"></i>
+                  <i class="fa-solid fa-star text-[#81c408]"></i>
+                  <i class="fa-solid fa-star text-[#81c408]"></i>
+                  <i class="fa-solid fa-star text-[#81c408]"></i>
+                  <i class="fa-solid fa-star text-[#747d88]"></i>
+                </div>
+                <p class="mb-[16px] text-[#45595b] text-[22px] font-bold">
+                 3.12
+                </p>
+                <a href="" class="whitespace-nowrap hover:bg-[#ffb524] hover:text-white duration-300 border border-[#ffb524] font-medium rounded-4xl px-[10px] py-[6px] text-primary text-[#81c408]"><i class="fa-solid fa-bag-shopping mr-2 text-[#81c408]"></i>Add to cart</a>
+              </div>
+            </div></div>
+          </div>
+        </div>
+        <!-- Customers -->
+         <div class="bg-[#f3f5f7] md:w-[1400px] md:m-auto rounded-2xl">
+            <div class="p-12 flex flex-col items-center gap-4 md:flex-row ">
+              <div class="bg-white rounded-2xl p-12 text-center flex flex-col items-center gap-4">
+                <i class="fa-solid fa-users text-[#ffb524] text-[60px]"></i>
+                <p class="text-3xl font-medium text-[#81c408]">Satisfied Customers</p>
+                <p class="text-4xl font-medium">1963</p>
+              </div>
+              <div class="bg-white rounded-2xl p-12 text-center flex flex-col items-center gap-4">
+                <i class="fa-solid fa-users text-[#ffb524] text-[60px]"></i>
+                <p class="text-3xl font-medium text-[#81c408]">Quality of Service</p>
+                <p class="text-4xl font-medium">99%</p>
+              </div>
+              <div class="bg-white rounded-2xl p-12 text-center flex flex-col items-center gap-4">
+                <i class="fa-solid fa-users text-[#ffb524] text-[60px]"></i>
+                <p class="text-3xl font-medium text-[#81c408]">Quality Sertificates</p>
+                <p class="text-4xl font-medium">33</p>
+              </div>
+              <div class="bg-white rounded-2xl p-12 text-center flex flex-col items-center gap-4">
+                <i class="fa-solid fa-users text-[#ffb524] text-[60px]"></i>
+                <p class="text-3xl font-medium text-[#81c408]">Aviable Products</p>
+                <p class="text-4xl font-medium">789</p>
+              </div>
+            </div>
+         </div>
+         
+
+    </main>
+    <footer class="bg-[#45595b] mt-7">
+      <div class="container px-[36px] lg:px-0 py-[48px] md:w-[1200px] md:m-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-center">
+          <div>
+            <h1 class="text-[#81c408] text-[50px] font-bold leading-none">
+              Fruitables
+            </h1>
+            <p class="text-[#ffb524]">Fresh products</p>
+          </div>
+          <div class="w-full">
+            <div class="flex items-center bg-white rounded-full overflow-hidden">
+              <input type="email" placeholder="Your Email" class="flex-1 min-w-0 px-6 py-4 outline-none">
+              <button class="shrink-0 px-8 py-4 bg-[#81c408] text-white font-semibold rounded-full hover:bg-[#ffb524] duration-300" type="button">
+                Subscribe Now
+              </button>
+            </div>
+          </div>
+          <div class="flex lg:justify-end gap-3">
+            <a href="#" class="w-11 h-11 rounded-full border border-[#ffb524] text-[#ffb524] inline-flex items-center justify-center hover:bg-[#ffb524] hover:text-white duration-300"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="w-11 h-11 rounded-full border border-[#ffb524] text-[#ffb524] inline-flex items-center justify-center hover:bg-[#ffb524] hover:text-white duration-300"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="w-11 h-11 rounded-full border border-[#ffb524] text-[#ffb524] inline-flex items-center justify-center hover:bg-[#ffb524] hover:text-white duration-300"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" class="w-11 h-11 rounded-full border border-[#ffb524] text-[#ffb524] inline-flex items-center justify-center hover:bg-[#ffb524] hover:text-white duration-300"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <hr class="border-white/20 my-[40px]">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div>
+            <h3 class="text-white text-[22px] lg:text-[24px] font-bold mb-4">
+              Why People Like us!
+            </h3>
+            <p class="text-white/60 leading-7 mb-6">
+              typesetting, remaining essentially unchanged. It was popularised
+              in the 1960s with the like Aldus PageMaker including of Lorem
+              ipsum.
+            </p>
+            <a href="#" class="inline-flex items-center justify-center px-8 py-3 rounded-full border border-[#ffb524] text-[#81c408] font-semibold hover:bg-[#ffb524] hover:text-white duration-300">Read More</a>
+          </div>
+          <div>
+            <h3 class="text-white text-[22px] lg:text-[24px] font-bold mb-4">
+              Shop Info
+            </h3>
+            <ul class="space-y-3 text-white/60 open">
+              <li>
+                <a href="#" class="hover:text-[#ffb524] duration-200">About Us</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#ffb524] duration-200">Contact Us</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#ffb524] duration-200">Privacy Policy</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#ffb524] duration-200">Terms &amp; Condition</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#ffb524] duration-200">Return Policy</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#ffb524] duration-200">FAQs &amp; Help</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-white text-[22px] lg:text-[24px] font-bold mb-4">
+              Account
+            </h3>
+            <ul class="space-y-3 text-white/60 open">
+              <li>
+                <a href="#" class="hover:text-[#ffb524] duration-200">My Account</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#ffb524] duration-200">Shop details</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#ffb524] duration-200">Shopping Cart</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#ffb524] duration-200">Wishlist</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#ffb524] duration-200">Order History</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#ffb524] duration-200">International Orders</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-white text-[22px] lg:text-[24px] font-bold mb-4">
+              Contact
+            </h3>
+            <ul class="space-y-3 text-white/60 open">
+              <li>Address: 1429 Netus Rd, NY 48247</li>
+              <li>Email: Example@gmail.com</li>
+              <li>Phone: +0123 4567 8910</li>
+              <li class="pt-3">Payment Accepted</li>
+            </ul>
+
+            <div class="flex gap-3 mt-4">
+              <img src="https://themewagon.github.io/fruitables/img/payment.png" alt="payment">
+            </div>
+          </div>
+        </div>
+        <div class="mt-[48px] flex flex-col lg:flex-row gap-4 items-center justify-between text-white">
+          <p>
+            <span class="text-[#81c408]">© Your Site Name</span>, All right
+            reserved.
+          </p>
+
+          <p>
+            Designed By
+            <a href="#" class="text-[#81c408] underline">HTML Codex</a>
+            Distributed By
+            <a href="#" class="text-[#81c408] underline">ThemeWagon</a>
+          </p>
+        </div>
+      </div>
+      <a href="#" class="fixed bottom-6 right-6 w-14 h-14 rounded-full bg-[#81c408] text-white inline-flex items-center justify-center hover:bg-[#ffb524] duration-300" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
+    </footer>
+    <script src="Js/App.js"></script>
+</body>
+</html>
